@@ -3,7 +3,9 @@
 Intro to Linux Part II Guide
 
 Thank you for coming to Introduction to Linux Part 2! – feel free to shoot me any questions you have  on discord! Dennis | Menace#0040
-Here are the notes for you to follow along with the workshop we just had last Friday, plus additional resources.
+Here are the notes for you to follow along with the workshop we just had last Friday, plus additional resources.  
+  
+Auxiliary: <a href="https://github.com/CalPolySWIFT/walkthroughs/blob/master/Linux-Commands-Worksheet.docx">Linux Commands Worksheet</a>
 
 *as with programming, a ‘//’ means that the rest of the line is a comment. A ‘$’ is the linux prompt
 
